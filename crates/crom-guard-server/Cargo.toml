@@ -24,7 +24,7 @@ doc = false
 crom-guard = { path = "../crom-guard" }
 # MCP Streamable HTTP server transport (MILESTONE_18 §10.3). Minor pinned:
 # rmcp changes its server API between minors.
-rmcp = { version = "~3.11", default-features = false, features = ["server", "transport-streamable-http-server"] }
+rmcp = { version = "~3.12", default-features = false, features = ["server", "transport-streamable-http-server"] }
 axum = { version = "0.8", default-features = false, features = ["http1", "json", "tokio"] }
 hyper = { version = "1", features = ["server", "http1"] }
 hyper-util = { version = "0.1", features = ["tokio", "service"] }
