@@ -21,7 +21,7 @@ getrandom = "0.4"
 zeroize = { version = "1.8", features = ["serde"] }
 # Argument validation (#351). Default features off: no remote or file `$ref`
 # resolution.
-jsonschema = { version = "0.61", default-features = false }
+jsonschema = { version = "0.67", default-features = false }
 # Diagnostics only; events never carry argument values or secrets.
 tracing = { version = "0.1", default-features = false, features = ["std"] }
 

@@ -37,7 +37,7 @@ crom-sdk = { workspace = true, features = ["fake-provider"] }
 crom-mcp = { workspace = true }
 async-trait = { workspace = true }
 futures = { workspace = true }
-jsonschema = { version = "0.61", default-features = false }
+jsonschema = { version = "0.67", default-features = false }
 # E4a (tests/guard_experiments.rs): provider transcripts served by wiremock.
 wiremock = { workspace = true }
 # Canary test: captures every trace event.
